@@ -9,26 +9,78 @@
 
 #hero{
   grid-template-columns: 1fr;
-  padding: 6rem 1.5rem 3rem;
   text-align: center;
+  padding: 5rem 1.5rem 3rem;
+  gap: 1rem;
+  text-align: center;
+  min-height: auto;
+}
+
+.hero-text { padding: 0 0.5rem; }
+
+.hero-tag { margin-bottom: 1.2rem; font-size: 0.72rem; }
+
+h1 {
+font-size: clamp(1.8rem, 8.5vw, 2.5rem);
+letter-spacing: -0.03em;
+word-break: break-word;
+overflow-wrap: break-word;
+hyphens: auto;
 }
 
 #hero .hero-desc{
   max-width: 100%;
+  font-size: 0.92rem;
+  margin-bottom: 1.8rem;
+  padding: 0 0.5rem;
 }
-.hero-btn, .social-links{
+.hero-btn{
+  justify-content: center;
+  margin-bottom: 2rem;
+  gap:0.8rem;
+}
+
+.social-links{
   justify-content: center;
 }
 .hero-image{
   order: -1;
+  padding: 0 0.5rem;
 }
 .image-wrapper img{
-  height: 320px;
+  height: 340px;
+  border-radius: 40% 40% 48% 48% / 10% 10% 5% 5%;
+
+
 }
 .stat-card { 
-  left: 0; bottom: 10px; 
+  left: -10px;
+  bottom: 20px;
+  padding: 0.7rem 1rem;
 }
+.stat-card .num { font-size: 1.2rem; }
+
+.stat-card .label { font-size: 0.68rem; }
+
 .exp-badge {
-   right: 0; top: 10px; 
+  right: -10px;
+  top: 20px;
+  padding: 0.7rem 0.9rem;
   }
+
+.exp-badge .num { font-size: 1.1rem; }
+
+.exp-badge .label { font-size: 0.65rem; }
 }
+
+@media (max-width: 375px) {
+h1 { font-size: 1.8rem; }
+
+.image-wrapper { max-width: 240px; }
+
+.image-wrapper img { height: 280px; }
+
+.stat-card { left: -5px; }
+
+.exp-badge { right: -5px; }
+    }
