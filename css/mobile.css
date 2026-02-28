@@ -1,0 +1,34 @@
+/* Responsiveness */
+@media(max-width:768px){
+  nav{
+    padding: 1rem 1.5rem;
+  }
+.nav-links{
+  display: none;
+}
+
+#hero{
+  grid-template-columns: 1fr;
+  padding: 6rem 1.5rem 3rem;
+  text-align: center;
+}
+
+#hero .hero-desc{
+  max-width: 100%;
+}
+.hero-btn, .social-links{
+  justify-content: center;
+}
+.hero-image{
+  order: -1;
+}
+.image-wrapper img{
+  height: 320px;
+}
+.stat-card { 
+  left: 0; bottom: 10px; 
+}
+.exp-badge {
+   right: 0; top: 10px; 
+  }
+}
